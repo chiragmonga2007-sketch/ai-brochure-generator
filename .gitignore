@@ -1,0 +1,12 @@
+# Secrets & environment
+.env
+
+# Python / Jupyter caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Earlier day notebooks / scratch files
+day1.ipynb
+day2.ipynb
+idk.py
